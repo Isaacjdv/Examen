@@ -12,8 +12,10 @@
   </ItemGroup>
   <ItemGroup>
     <None Remove="Views\Login\" />
+    <None Remove="Views\Usuarios\" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Views\Login\" />
+    <Folder Include="Views\Usuarios\" />
   </ItemGroup>
 </Project>
