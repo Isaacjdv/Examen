@@ -1,7 +1,7 @@
 {
   "version": 3,
   "targets": {
-    "net7.0": {
+    "net9.0": {
       "Newtonsoft.Json/13.0.4": {
         "type": "package",
         "compile": {
@@ -50,35 +50,41 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net7.0": [
+    "net9.0": [
       "Newtonsoft.Json >= 13.0.4"
     ]
   },
   "packageFolders": {
-    "/Users/davidnavarrete/.nuget/packages/": {}
+    "C:\\Users\\ISAAC\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/davidnavarrete/Projects/Login_asp_spring/Front_Login/Front_Login/Front_Login.csproj",
+      "projectUniqueName": "C:\\Users\\ISAAC\\Source\\Repos\\Login_asp_spring\\Front_Login\\Front_Login\\Front_Login.csproj",
       "projectName": "Front_Login",
-      "projectPath": "/Users/davidnavarrete/Projects/Login_asp_spring/Front_Login/Front_Login/Front_Login.csproj",
-      "packagesPath": "/Users/davidnavarrete/.nuget/packages/",
-      "outputPath": "/Users/davidnavarrete/Projects/Login_asp_spring/Front_Login/Front_Login/obj/",
+      "projectPath": "C:\\Users\\ISAAC\\Source\\Repos\\Login_asp_spring\\Front_Login\\Front_Login\\Front_Login.csproj",
+      "packagesPath": "C:\\Users\\ISAAC\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ISAAC\\Source\\Repos\\Login_asp_spring\\Front_Login\\Front_Login\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "/Users/davidnavarrete/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\ISAAC\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
-        "net7.0"
+        "net9.0"
       ],
       "sources": {
-        "/usr/local/share/dotnet/sdk/7.0.317/Sdks/Microsoft.NET.Sdk.Web/library-packs": {},
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net7.0": {
-          "targetAlias": "net7.0",
+        "net9.0": {
+          "targetAlias": "net9.0",
           "projectReferences": {}
         }
       },
@@ -86,11 +92,17 @@
         "warnAsError": [
           "NU1605"
         ]
-      }
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
-      "net7.0": {
-        "targetAlias": "net7.0",
+      "net9.0": {
+        "targetAlias": "net9.0",
         "dependencies": {
           "Newtonsoft.Json": {
             "target": "Package",
@@ -116,7 +128,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
